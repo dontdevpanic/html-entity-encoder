@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Convert text to HTML entities and back - perfect for email obfuscation, privacy protection, and displaying special characters safely.">
+        <meta name="author" content="Bianca | DevPanicZone">
+        <title>HTML Entity Encoder & Decoder | DevPanicZone</title>
+        <link rel="icon" type="img/svg+xml" href="favicon.svg">
+        <link rel="icon" type="img/png" href="favicon.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <div class="container">
+                <div class="header-top">
+                    <div class="brand">
+                        <a href="/" class="brand-link">
+                            <img src="favicon.svg" alt="" class="logo-icon">
+                            <span class="brand-name">HTML Entity Encoder</span>
+                        </a>
+                    </div>
+
+                    <nav class="main-nav" aria-label="Main navigation">
+                        <ul class="nav-list">
+                            <li><a href="https://github.com/dontdevpanic" class="nav-link">GitHub Profile</a></li>
+                            <li><a href="https://github.com/dontdevpanic/html-entity-encoder" class="nav-link">GitHub
+                                    Project</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="header-controls">
+                        <a href="index.html" class="lang-link" title="Zu Deutsch wechseln">DE</a>
+                        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                            <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <circle cx="10" cy="10" r="4" />
+                                <line x1="10" y1="1" x2="10" y2="3" />
+                                <line x1="10" y1="17" x2="10" y2="19" />
+                                <line x1="3.34" y1="3.34" x2="4.76" y2="4.76" />
+                                <line x1="15.24" y1="15.24" x2="16.66" y2="16.66" />
+                                <line x1="1" y1="10" x2="3" y2="10" />
+                                <line x1="17" y1="10" x2="19" y2="10" />
+                                <line x1="3.34" y1="16.66" x2="4.76" y2="15.24" />
+                                <line x1="15.24" y1="4.76" x2="16.66" y2="3.34" />
+                            </svg>
+                            <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+
+            <!-- Hero -->
+            <section class="hero">
+                <div class="container">
+                    <h1 class="header-title">HTML Entity Encoder & Decoder</h1>
+                    <p class="header-subtitle">Convert text to numeric HTML entities - for email spam protection,
+                        privacy, and
+                        more
+                    </p>
+                </div>
+            </section>
+
+            <div class="container">
+                <!-- Entity Encoder Tool -->
+                <section class="tool-section">
+                    <h2>Entity Encoder</h2>
+                    <p>Convert text to HTML entities - each character becomes a numeric code like
+                        <code>&amp;#65;</code>
+                        (the letter A).
+                    </p>
+
+                    <div class="tool-box entity-encoder">
+                        <div class="tool-header">
+                            <span class="tool-label">Input</span>
+                            <div class="tool-actions">
+                                <button class="btn btn-secondary paste-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="5" y="2" width="9" height="11" rx="1" />
+                                        <path d="M3 5v9a2 2 0 0 0 2 2h6" />
+                                        <path d="M7 2h4v2H7z" />
+                                    </svg>
+                                    Paste
+                                </button>
+                                <button class="btn btn-primary encode-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <polyline points="9 1 15 7 9 13" />
+                                        <polyline points="1 1 7 7 1 13" />
+                                    </svg>
+                                    Encode
+                                </button>
+
+                            </div>
+                        </div>
+                        <textarea class="code-input" placeholder="Enter text, e.g., info@example.com"></textarea>
+                        <div class="tool-divider">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path d="M8 1l-1 1 3.5 3.5H1v1.5h9.5L7 10.5l1 1 5-5-5-5z" />
+                            </svg>
+                        </div>
+                        <div class="tool-header">
+                            <span class="tool-label">Output</span>
+                            <div class="tool-actions">
+                                <button class="btn btn-secondary copy-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="5" y="5" width="9" height="9" rx="1" />
+                                        <path d="M3 11V3a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-output" placeholder="Encoded text will appear here..."
+                            readonly></textarea>
+                    </div>
+                </section>
+
+                <!-- Entity Decoder Tool -->
+                <section class="tool-section">
+                    <h2>Entity Decoder</h2>
+                    <p>Convert HTML entities back to readable text - useful for checking or analyzing code.</p>
+
+                    <div class="tool-box entity-decoder">
+                        <div class="tool-header">
+                            <span class="tool-label">Input</span>
+                            <div class="tool-actions">
+                                <button class="btn btn-secondary paste-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="5" y="2" width="9" height="11" rx="1" />
+                                        <path d="M3 5v9a2 2 0 0 0 2 2h6" />
+                                        <path d="M7 2h4v2H7z" />
+                                    </svg>
+                                    Paste
+                                </button>
+                                <button class="btn btn-primary decode-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <polyline points="7 1 1 7 7 13" />
+                                        <polyline points="15 1 9 7 15 13" />
+                                    </svg>
+                                    Decode
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-input"
+                            placeholder="Paste entity code, e.g., &#72;&#101;&#108;&#108;&#111; (Hello)"></textarea>
+                        <div class="tool-divider">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path d="M8 1l-1 1 3.5 3.5H1v1.5h9.5L7 10.5l1 1 5-5-5-5z" />
+                            </svg>
+                        </div>
+                        <div class="tool-header">
+                            <span class="tool-label">Output</span>
+                            <div class="tool-actions">
+                                <button class="btn btn-secondary copy-btn">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="5" y="5" width="9" height="9" rx="1" />
+                                        <path d="M3 11V3a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-output" placeholder="Decoded text will appear here..."
+                            readonly></textarea>
+                    </div>
+                </section>
+
+                <!-- What is it? -->
+                <section class="content-section">
+                    <h2>What is an Entity Encoder?</h2>
+                    <p>An Entity Encoder converts <strong>each character</strong> of text into its numeric HTML entity
+                        code. For example, the letter <code>A</code> becomes <code>&#65;</code> - that's the ASCII code
+                        for "A".</p>
+                    <p>The browser displays the text normally, but the source code contains only a sequence of numbers.
+                        This makes it harder for simple bots and crawlers to recognize the actual content.</p>
+
+                    <div class="info-box">
+                        <div class="info-content">
+                            <strong>Important:</strong>
+                            <p>This is <em>obfuscation</em>, not real encryption! The text isn't "secret" - every
+                                browser automatically converts the codes back. The protection only works against simple
+                                scripts that scan source code for specific patterns.</p>
+                        </div>
+                        <div class="info-icon"></div>
+                    </div>
+                </section>
+
+                <!-- Live Preview -->
+                <section class="content-section">
+                    <h2>Live Preview</h2>
+                    <p>This is how encoded text looks in the browser - identical to the original:</p>
+
+                    <div class="preview-grid">
+                        <div class="preview-box">
+                            <h3>Original</h3>
+                            <p class="preview-text">info@example.com</p>
+                        </div>
+                        <div class="preview-box">
+                            <h3>Entity-Encoded</h3>
+                            <p class="preview-text">
+                                &#105;&#110;&#102;&#111;&#64;&#101;&#120;&#97;&#109;&#112;&#108;&#101;&#46;&#99;&#111;&#109;
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="text-muted">Both lines look identical - but in the source code, the second line is just
+                        numeric code:</p>
+                    <code
+                        class="code-inline">&#38;#105;&#38;#110;&#38;#102;&#38;#111;&#38;#64;&#38;#101;&#38;#120;&#38;#97;&#38;#109;&#38;#112;&#38;#108;&#38;#101;&#38;#46;&#38;#99;&#38;#111;&#38;#109;</code>
+                </section>
+
+                <!-- Use Cases -->
+                <section class="content-section">
+                    <h2>What Can I Use This For?</h2>
+
+                    <div class="use-case">
+                        <h3>1. Protect Email Addresses from Spam Bots</h3>
+                        <p>The most common use case: spam bots scan websites for the <code>@</code> symbol or
+                            <code>mailto:</code> links. If you convert your email address to entities, simple bots won't
+                            find it anymore.
+                        </p>
+                    </div>
+
+                    <div class="use-case">
+                        <h3>2. Obfuscate Phone Numbers</h3>
+                        <p>Phone numbers are also collected by bots. The same trick works just as well here.</p>
+                    </div>
+
+                    <div class="use-case">
+                        <h3>3. Privacy Policies and Legal Pages</h3>
+                        <p>Required information like names and addresses must be on the website, but that doesn't mean
+                            they need to be readable by every crawler.</p>
+                    </div>
+
+                    <div class="use-case">
+                        <h3>4. Safely Embed Unicode & Special Characters</h3>
+                        <p>Some characters cause problems in certain contexts. Entity encoding ensures they display
+                            correctly everywhere - regardless of the file's character encoding.</p>
+                    </div>
+
+                    <div class="info-box warning">
+                        <div class="info-content">
+                            <strong>Not suitable for:</strong>
+                            <p><strong>Real security requirements!</strong> If you need to truly protect sensitive data,
+                                you need server-side solutions, CAPTCHAs, or contact forms.</p>
+                        </div>
+                        <div class="danger-icon"></div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p>Created with ❤️ by <a href="https://github.com/dontdevpanic" target="_blank" rel="noopener">Bianca |
+                        DontDevPanic</a></p>
+                <p class="footer-note">A tool from my learning project <a
+                        href="https://devpaniczone.de/">DevPanicZone</a>, developed with a healthy dose of AI support
+                    during vibe coding.
+                </p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
