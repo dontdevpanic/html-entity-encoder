@@ -4,7 +4,7 @@
 
 Ein einfaches, elegantes Web-Tool zum Umwandeln von Text in HTML-Entities und zurück. Perfekt für E-Mail-Verschleierung, Datenschutz und sichere Darstellung von Sonderzeichen.
 
-**[Live Demo](https://dontdevpanic.github.io/html-entity-encoder/)**
+[![Live Demo](https://img.shields.io/badge/demo-live-blue)](https://dontdevpanic.github.io/html-entity-encoder/)
 
 ![HTML Entity Encoder](html-entity-encoder.jpg)
 
@@ -44,24 +44,11 @@ Verschleiere Pflichtangaben in Datenschutzerklärungen und rechtlichen Hinweisen
 ### 4. Sonderzeichen
 Bette Unicode und Sonderzeichen sicher ein, unabhängig von der Datei-Kodierung.
 
-## Los geht's
+## Live Demo
 
-### Option 1: Online nutzen
-Besuche einfach die [Live Demo](https://dontdevpanic.github.io/html-entity-encoder/)
+Besuche die [Live Demo](https://dontdevpanic.github.io/html-entity-encoder/) und teste das Tool.
 
 **Keine Installation. Keine Cookies. Kein Tracking.** Alles läuft lokal in deinem Browser.
-
-### Option 2: Lokal ausführen
-
-1. Repository klonen:
-```bash
-git clone https://github.com/dontdevpanic/html-entity-encoder.git
-cd html-entity-encoder
-```
-
-2. `index.html` im Browser öffnen - fertig!
-
-Kein Build-Prozess, keine Dependencies, keine Komplikationen.
 
 ## Projektstruktur
 
@@ -136,33 +123,21 @@ body {
 }
 ```
 
-## Mitwirken
-
-Beiträge sind willkommen! Fühle dich frei:
-
-- Bugs zu melden
-- Neue Features vorzuschlagen
-- Pull Requests einzureichen
-- Dokumentation zu verbessern
-
 ## Lizenz
 
 Dieses Projekt ist Open Source und unter der [MIT-Lizenz](LICENSE) verfügbar.
 
 ## Entwicklung
 
-- Erstellt mit ❤️ von [Bianca | DevPanicZone](https://github.com/dontdevpanic)
+- Erstellt mit ❤️ von [Bianca | DontDevPanic](https://github.com/dontdevpanic)
 - Teil des [DevPanicZone](https://devpaniczone.de/) Lernprojekts
 - Dieses Tool wurde mit KI-Unterstützung entwickelt
 
 ## Verwandte Projekte
 
-Schau dir andere Tools von DevPanicZone an:
+Schau dir andere Tools von DontDevPanic an:
 - [HTML Code Escaper](https://github.com/dontdevpanic/html-code-escaper) - HTML-Code auf Websites anzeigen
 
-## Feedback
-
-Hast du Fragen oder Vorschläge? Gerne ein [Issue eröffnen](https://github.com/dontdevpanic/html-entity-encoder/issues) auf GitHub!
 
 ---
 
