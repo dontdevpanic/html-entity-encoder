@@ -647,6 +647,12 @@ pre code {
     color: var(--text-secondary);
 }
 
+.footer .nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
 .footer-note {
     font-size: 0.875rem;
     color: var(--text-muted);

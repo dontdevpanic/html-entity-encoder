@@ -68,7 +68,6 @@ No build process, no dependencies, no complications.
 
 ```
 html-entity-encoder/
-html-entity-encoder/
 ├── index.html          # Main HTML structure (German)
 ├── index-en.html       # English version
 ├── style.css           # Styles with dark/light mode
